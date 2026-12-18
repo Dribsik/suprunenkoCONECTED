@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Відгуки — Урологічний кабінет</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="clinic-header"><div class="container clinic-nav"><a class="clinic-brand" href="index.html"><span class="brand-icon">⚕</span><span>Урологічний кабінет<small>Лікар Супруненко · Полтава</small></span></a><button class="clinic-menu" id="clinicMenu" aria-label="Меню" aria-expanded="false" aria-controls="clinicNav">☰</button><nav class="clinic-links" id="clinicNav" aria-label="Основна навігація"><a href="index.html" >Головна</a><a href="poslugy.html" >Послуги</a><a href="ceny.html" >Ціни</a><a href="fotogalereya.html" >Галерея</a><a href="vidguky.html" aria-current="page" >Відгуки</a><a href="kontakty.html" >Контакти</a><a href="ai.html" >Помічник</a><a href="kabinet.html" >Кабінет</a><a href="zapis.html" class="nav-book">Записатися</a></nav><button class="clinic-theme" id="clinicTheme" aria-label="Змінити тему">◐</button></div></header>
+
+
+<main>
+
+    <section class="reviews-page">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Відгуки наших пацієнтів
+            </h2>
+
+            <p class="center-text">
+                Дякуємо нашим пацієнтам за довіру
+                та добрі слова про роботу лікаря.
+            </p>
+
+
+            <div class="reviews-layout">
+
+
+                <!-- ВІДГУКИ -->
+
+                <div class="reviews-list" id="reviewsList">
+
+                    <article class="review-card">
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            Дуже уважний та професійний лікар.
+                            Все доступно пояснив та відповів
+                            на всі запитання. Дякую за допомогу!
+                        </p>
+
+                        <div class="review-author">
+
+                            <strong>
+                                Олександр
+                            </strong>
+
+                            <span>
+                                Пацієнт
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            Залишився задоволений.
+                            Лікар приїхав додому,
+                            поставив катетер.
+                            Дуже дякую лікарю.
+                        </p>
+
+                        <div class="review-author">
+
+                            <strong>
+                                Андрій
+                            </strong>
+
+                            <span>
+                                Пацієнт
+                            </span>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="review-card">
+
+                        <div class="review-stars">
+                            ★★★★★
+                        </div>
+
+                        <p class="review-text">
+                            Дякую лікарю за уважне ставлення
+                            та професійний підхід.
+                            Рекомендую!
+                        </p>
+
+                        <div class="review-author">
+
+                            <strong>
+                                Ірина
+                            </strong>
+
+                            <span>
+                                Пацієнтка
+                            </span>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- ФОРМА -->
+
+                <div class="review-form-box">
+
+                    <h3>
+                        Залишити відгук
+                    </h3>
+
+                    <p>
+                        Поділіться своїм враженням
+                        про консультацію.
+                    </p>
+
+
+                    <form id="reviewForm">
+
+                        <label for="reviewName">
+                            Ваше ім’я
+                        </label>
+
+                        <input
+                            id="reviewName"
+                            type="text"
+                            placeholder="Введіть ваше ім’я"
+                            required
+                        >
+
+
+                        <label for="reviewRating">
+                            Оцінка
+                        </label>
+
+                        <select
+                            id="reviewRating"
+                            required
+                        >
+
+                            <option value="">
+                                Оберіть оцінку
+                            </option>
+
+                            <option value="5">
+                                ★★★★★ — 5
+                            </option>
+
+                            <option value="4">
+                                ★★★★☆ — 4
+                            </option>
+
+                            <option value="3">
+                                ★★★☆☆ — 3
+                            </option>
+
+                            <option value="2">
+                                ★★☆☆☆ — 2
+                            </option>
+
+                            <option value="1">
+                                ★☆☆☆☆ — 1
+                            </option>
+
+                        </select>
+
+
+                        <label for="reviewText">
+                            Ваш відгук
+                        </label>
+
+                        <textarea
+                            id="reviewText"
+                            rows="6"
+                            placeholder="Напишіть ваш відгук..."
+                            required
+                        ></textarea>
+
+
+                        <button
+                            type="submit"
+                            class="appointment-submit"
+                        >
+                            ⭐ Опублікувати відгук
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div class="container">
+
+        <p>
+            © 2026 Урологічний кабінет
+            лікаря Супруненка
+        </p>
+
+        <p>
+            м. Полтава, вул. Чорновола 2Б
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+<script src="clinic.js"></script></body>
+
+</html>

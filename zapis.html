@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Записатися — Урологічний кабінет</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="clinic-header"><div class="container clinic-nav"><a class="clinic-brand" href="index.html"><span class="brand-icon">⚕</span><span>Урологічний кабінет<small>Лікар Супруненко · Полтава</small></span></a><button class="clinic-menu" id="clinicMenu" aria-label="Меню" aria-expanded="false" aria-controls="clinicNav">☰</button><nav class="clinic-links" id="clinicNav" aria-label="Основна навігація"><a href="index.html" >Головна</a><a href="poslugy.html" >Послуги</a><a href="ceny.html" >Ціни</a><a href="fotogalereya.html" >Галерея</a><a href="vidguky.html" >Відгуки</a><a href="kontakty.html" >Контакти</a><a href="ai.html" >Помічник</a><a href="kabinet.html" >Кабінет</a><a href="zapis.html" aria-current="page" class="nav-book">Записатися</a></nav><button class="clinic-theme" id="clinicTheme" aria-label="Змінити тему">◐</button></div></header><main>
+
+
+<section class="ai-section">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            📅 Записатися на консультацію
+        </h2>
+
+        <p class="center-text">
+            Заповніть форму, і ми зв’яжемося з вами
+            для підтвердження запису.
+        </p>
+
+
+        <div class="ai-chat">
+
+            <form
+                action="https://formspree.io/f/xljrvqbg"
+                method="POST"
+            >
+
+                <div style="padding:25px;">
+
+                    <label for="name">
+                        Ваше ім’я
+                    </label>
+
+                    <input
+                        id="name"
+                        type="text"
+                        name="Ім’я"
+                        required
+                        placeholder="Введіть ваше ім’я"
+                    >
+
+
+                    <label for="phone">
+                        Номер телефону
+                    </label>
+
+                    <input
+                        id="phone"
+                        type="tel"
+                        name="Телефон"
+                        required
+                        placeholder="+380..."
+                    >
+
+
+                    <label for="email">
+                        Email
+                    </label>
+
+                    <input
+                        id="email"
+                        type="email"
+                        name="Email"
+                        placeholder="example@gmail.com"
+                    >
+
+
+                    <label for="date">
+                        Бажана дата
+                    </label>
+
+                    <input
+                        id="date"
+                        type="date"
+                        name="Дата"
+                    >
+
+
+                    <label for="time">
+                        Бажаний час
+                    </label>
+
+                    <input
+                        id="time"
+                        type="time"
+                        name="Час"
+                    >
+
+
+                    <label for="service">Послуга</label><select id="service" name="Послуга" required><option value="">Оберіть послугу</option><option>Простатит</option><option>Цистит</option><option>Сечокам’яна хвороба</option><option>Діагностика</option><option>Аденома простати</option><option>Уретрит</option><option>Чоловіче здоров’я</option><option>Чоловіче безпліддя</option><option>УЗД та обстеження</option><option>Профілактичний огляд</option><option>Виїзд додому</option></select><label for="comment">
+                        Коментар
+                    </label>
+
+                    <textarea
+                        id="comment"
+                        name="Коментар"
+                        rows="5"
+                        placeholder="Коротко опишіть питання..."
+                    ></textarea>
+
+
+                    <input
+                        type="hidden"
+                        name="_subject"
+                        value="Нова заявка на запис — Урологічний кабінет"
+                    >
+
+
+                    <button
+                        type="submit"
+                        class="appointment-submit"
+                    >
+                        📅 Надіслати заявку
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <div class="ai-disclaimer">
+
+                <span>ℹ️</span>
+
+                <div>
+                    Після надсилання заявки необхідно дочекатися
+                    дзвінка від нашого лікаря.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main><footer>
+
+    <div class="container">
+
+        <p>
+            © 2026 Урологічний кабінет лікаря Супруненка
+        </p>
+
+        <p>
+            м. Полтава, вул. Чорновола 2Б
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+<script src="clinic.js"></script></body>
+</html>

@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Контакти — Урологічний кабінет лікаря Супруненка</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="clinic-header"><div class="container clinic-nav"><a class="clinic-brand" href="index.html"><span class="brand-icon">⚕</span><span>Урологічний кабінет<small>Лікар Супруненко · Полтава</small></span></a><button class="clinic-menu" id="clinicMenu" aria-label="Меню" aria-expanded="false" aria-controls="clinicNav">☰</button><nav class="clinic-links" id="clinicNav" aria-label="Основна навігація"><a href="index.html" >Головна</a><a href="poslugy.html" >Послуги</a><a href="ceny.html" >Ціни</a><a href="fotogalereya.html" >Галерея</a><a href="vidguky.html" >Відгуки</a><a href="kontakty.html" aria-current="page" >Контакти</a><a href="ai.html" >Помічник</a><a href="kabinet.html" >Кабінет</a><a href="zapis.html" class="nav-book">Записатися</a></nav><button class="clinic-theme" id="clinicTheme" aria-label="Змінити тему">◐</button></div></header><main>
+
+
+
+<!-- =========================================================
+     PAGE HEADER
+========================================================= -->
+
+<section class="page-header">
+
+    <div class="container">
+
+        <h2>
+            Контакти
+        </h2>
+
+        <p>
+            Як нас знайти
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     CONTACTS
+========================================================= -->
+
+<section class="contacts">
+
+    <div class="container contact-grid">
+
+
+        <!-- PHONE -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                📞
+            </div>
+
+            <h3>
+                Телефон
+            </h3>
+
+            <a href="tel:+380509022563">
+                +38 (050) 902-25-63
+            </a>
+
+            <p>
+                Viber доступний
+            </p>
+
+        </div>
+
+
+
+        <!-- WORKING HOURS -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                🕐
+            </div>
+
+            <h3>
+                Режим роботи
+            </h3>
+
+            <p>
+                <strong>Пн–Пт:</strong>
+                за домовленістю
+            </p>
+
+            <p>
+                <strong>Сб–Нд:</strong>
+                за домовленістю
+            </p>
+
+        </div>
+
+
+
+        <!-- ADDRESS -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+                📍
+            </div>
+
+            <h3>
+                Адреса
+            </h3>
+
+            <p>
+                м. Полтава
+            </p>
+
+            <p>
+                вул. Чорновола 2Б,
+                Біля швидко друк
+            </p>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     MAP
+========================================================= -->
+
+<section class="map-section">
+
+    <div class="container">
+
+        <div class="map-placeholder">
+
+            <div>
+
+                <span>
+                    📍
+                </span>
+
+                <h3>
+                    Урологічний кабінет
+                </h3>
+
+                <p>
+                    м. Полтава, вул. Чорновола 2Б,
+                    Біля швидко друк
+                </p>
+
+
+                <a
+                    href="https://www.google.com/maps/dir//49.5933881,34.5549171/@49.593322,34.5550802,20.5z?entry=ttu&g_ep=EgoyMDI2MDgxNy4wIKXMDSoASAFQAw%3D%3D"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="map-button"
+                >
+                    📍 Відкрити в Google Maps
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+</main><footer>
+
+    <div class="container footer-content">
+
+        <div>
+
+            <h3>
+                Урологічний кабінет
+            </h3>
+
+            <p>
+                лікаря Супруненка
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <p>
+                📍 м. Полтава, вул. Чорновола 2Б
+            </p>
+
+            <p>
+                📞 +38 (050) 902-25-63
+            </p>
+
+            <p>
+                © 2026 Урологічний кабінет
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+
+<script>
+
+"use strict";
+
+
+/* =========================================================
+   THEME
+========================================================= */
+
+const themeToggle =
+    document.getElementById("themeToggle");
+
+
+function loadTheme() {
+
+    const savedTheme =
+        localStorage.getItem("theme");
+
+    const isDark =
+        savedTheme === "dark";
+
+
+    document.body.classList.toggle(
+        "dark-mode",
+        isDark
+    );
+
+
+    if (themeToggle) {
+
+        themeToggle.textContent =
+            isDark ? "☀️" : "🌙";
+
+    }
+
+}
+
+
+loadTheme();
+
+
+if (themeToggle) {
+
+    themeToggle.addEventListener(
+        "click",
+        function () {
+
+            const isDark =
+                document.body.classList.toggle(
+                    "dark-mode"
+                );
+
+
+            localStorage.setItem(
+                "theme",
+                isDark ? "dark" : "light"
+            );
+
+
+            themeToggle.textContent =
+                isDark ? "☀️" : "🌙";
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+const mobileMenu =
+    document.getElementById("mobileMenu");
+
+const nav =
+    document.querySelector("nav");
+
+
+if (
+    mobileMenu &&
+    nav
+) {
+
+    mobileMenu.addEventListener(
+        "click",
+        function () {
+
+            nav.classList.toggle(
+                "mobile-open"
+            );
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   ACTIVE PAGE
+========================================================= */
+
+function setActivePage() {
+
+    const currentPage =
+        window.location.pathname
+            .split("/")
+            .pop() || "index.html";
+
+
+    document
+        .querySelectorAll("nav a")
+        .forEach(
+            function (link) {
+
+                const href =
+                    link.getAttribute("href");
+
+
+                if (!href) {
+                    return;
+                }
+
+
+                if (
+                    href === currentPage
+                ) {
+
+                    link.classList.add(
+                        "active"
+                    );
+
+                }
+
+            }
+        );
+
+}
+
+
+setActivePage();
+
+
+
+/* =========================================================
+   PHONE
+========================================================= */
+
+document
+    .querySelectorAll('a[href^="tel:"]')
+    .forEach(
+        function (link) {
+
+            link.addEventListener(
+                "click",
+                function () {
+
+                    console.log(
+                        "Дзвінок:",
+                        link.href
+                    );
+
+                }
+            );
+
+        }
+    );
+
+
+
+/* =========================================================
+   BUTTON EFFECT
+========================================================= */
+
+document
+    .querySelectorAll(
+        "button, .appointment-button, .ai-button, .cabinet-button, .map-button"
+    )
+    .forEach(
+        function (button) {
+
+            button.addEventListener(
+                "mousedown",
+                function () {
+
+                    button.classList.add(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+
+            button.addEventListener(
+                "mouseup",
+                function () {
+
+                    button.classList.remove(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+
+            button.addEventListener(
+                "mouseleave",
+                function () {
+
+                    button.classList.remove(
+                        "button-pressed"
+                    );
+
+                }
+            );
+
+        }
+    );
+
+
+
+/* =========================================================
+   COOKIE
+========================================================= */
+
+const cookieBanner =
+    document.getElementById("cookieBanner");
+
+const acceptCookies =
+    document.getElementById("acceptCookies");
+
+const rejectCookies =
+    document.getElementById("rejectCookies");
+
+
+if (
+    cookieBanner &&
+    localStorage.getItem("cookieChoice")
+) {
+
+    cookieBanner.classList.add(
+        "hidden"
+    );
+
+}
+
+
+if (acceptCookies) {
+
+    acceptCookies.addEventListener(
+        "click",
+        function () {
+
+            localStorage.setItem(
+                "cookieChoice",
+                "accepted"
+            );
+
+
+            if (cookieBanner) {
+
+                cookieBanner.classList.add(
+                    "hidden"
+                );
+
+            }
+
+        }
+    );
+
+}
+
+
+if (rejectCookies) {
+
+    rejectCookies.addEventListener(
+        "click",
+        function () {
+
+            localStorage.setItem(
+                "cookieChoice",
+                "rejected"
+            );
+
+
+            if (cookieBanner) {
+
+                cookieBanner.classList.add(
+                    "hidden"
+                );
+
+            }
+
+        }
+    );
+
+}
+
+</script>
+
+
+<script src="clinic.js"></script></body>
+
+</html>
