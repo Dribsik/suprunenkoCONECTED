@@ -1,0 +1,1141 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>ІІ-помічник — Урологічний кабінет</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header class="clinic-header"><div class="container clinic-nav"><a class="clinic-brand" href="index.html"><span class="brand-icon">⚕</span><span>Урологічний кабінет<small>Лікар Супруненко · Полтава</small></span></a><button class="clinic-menu" id="clinicMenu" aria-label="Меню" aria-expanded="false" aria-controls="clinicNav">☰</button><nav class="clinic-links" id="clinicNav" aria-label="Основна навігація"><a href="index.html" >Головна</a><a href="poslugy.html" >Послуги</a><a href="ceny.html" >Ціни</a><a href="fotogalereya.html" >Галерея</a><a href="vidguky.html" >Відгуки</a><a href="kontakty.html" >Контакти</a><a href="ai.html" aria-current="page" >Помічник</a><a href="kabinet.html" >Кабінет</a><a href="zapis.html" class="nav-book">Записатися</a></nav><button class="clinic-theme" id="clinicTheme" aria-label="Змінити тему">◐</button></div></header>
+
+
+<!-- =========================================================
+     MAIN
+========================================================= -->
+
+<main>
+
+<section class="ai-section">
+
+    <div class="container">
+
+
+        <!-- =================================================
+             INTRO
+        ================================================== -->
+
+        <div class="ai-intro">
+
+            <div class="robot-big">
+                🤖
+            </div>
+
+            <div>
+
+                <h2 class="section-title">
+                    ІІ-помічник уролога
+                </h2>
+
+                <p class="center-text">
+
+                    Віртуальний помічник кабінету
+                    лікаря Супруненка.
+
+                    <br>
+
+                    Я відповідаю на запитання про
+                    послуги, запис та інформацію
+                    представлену на сайті.
+
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             CHAT
+        ================================================== -->
+
+        <div class="ai-chat">
+
+
+            <!-- CHAT HEADER -->
+
+            <div class="ai-chat-header">
+
+                <div class="ai-chat-avatar">
+                    🤖
+                </div>
+
+                <div class="ai-chat-info">
+
+                    <h3>
+                        ІІ-помічник
+                    </h3>
+
+                    <p>
+
+                        <span class="online-dot"></span>
+
+                        Онлайн
+
+                    </p>
+
+                </div>
+
+                <button
+                    class="clear-button"
+                    id="clearChat"
+                    type="button"
+                    title="Очистити чат"
+                    aria-label="Очистити чат"
+                >
+                    🗑️
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 QUICK QUESTIONS
+            ================================================== -->
+
+            <div class="quick-questions">
+
+                <button
+                    type="button"
+                    onclick="quickQuestion('Які послуги є у кабінеті?')"
+                >
+                    🩺 Послуги
+                </button>
+
+                <button
+                    type="button"
+                    onclick="quickQuestion('Які є обстеження?')"
+                >
+                    🔬 Обстеження
+                </button>
+
+                <button
+                    type="button"
+                    onclick="quickQuestion('Скільки коштують послуги?')"
+                >
+                    💰 Ціни
+                </button>
+
+                <button
+                    type="button"
+                    onclick="quickQuestion('Як записатися на прийом?')"
+                >
+                    📅 Запис
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 MESSAGES
+            ================================================== -->
+
+            <div
+                class="ai-messages"
+                id="aiMessages"
+            >
+
+                <div class="message-row bot-row">
+
+                    <div class="message-avatar">
+                        🤖
+                    </div>
+
+                    <div class="ai-message bot-message">
+
+                        <div class="message-name">
+                            ІІ-помічник
+                        </div>
+
+                        <div>
+
+                            Вітаю! 👋
+
+                            <br>
+                            <br>
+
+                            Я віртуальний помічник
+                            урологічного кабінету
+                            лікаря Супруненка.
+
+                            <br>
+                            <br>
+
+                            Я можу розповісти про
+                            послуги кабінету, обстеження,
+                            ціни та запис на прийом.
+
+                            <br>
+                            <br>
+
+                            Напишіть своє питання нижче 👇
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 TYPING
+            ================================================== -->
+
+            <div
+                class="typing"
+                id="typing"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+                <label>
+                    Помічник друкує...
+                </label>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 INPUT
+            ================================================== -->
+
+            <div class="ai-input-area">
+
+                <input
+                    type="text"
+                    id="aiInput"
+                    autocomplete="off"
+                    maxlength="500"
+                    placeholder="Напишіть своє питання..."
+                >
+
+                <button
+                    id="sendButton"
+                    type="button"
+                    onclick="sendMessage()"
+                >
+
+                    <span>
+                        Надіслати
+                    </span>
+
+                    <b>
+                        ➤
+                    </b>
+
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 DISCLAIMER
+            ================================================== -->
+
+            <div class="ai-disclaimer">
+
+                <span>
+                    ⚠️
+                </span>
+
+                <div>
+
+                    <strong>
+                        Важливо:
+                    </strong>
+
+                    Помічник працює за заздалегідь
+                    заданою інформацією сайту та
+                    не встановлює діагнози.
+
+                    <br>
+
+                    Для отримання медичної консультації
+                    зверніться до лікаря.
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     INFORMATION
+========================================================= -->
+
+<section class="info-section">
+
+    <div class="container">
+
+        <h2>
+            Що може ІІ-помічник?
+        </h2>
+
+
+        <div class="info-grid">
+
+
+            <div class="info-card">
+
+                <div>
+                    🩺
+                </div>
+
+                <h3>
+                    Послуги
+                </h3>
+
+                <p>
+                    Інформація про послуги
+                    урологічного кабінету.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-card">
+
+                <div>
+                    🔬
+                </div>
+
+                <h3>
+                    Обстеження
+                </h3>
+
+                <p>
+                    Допомога з інформацією
+                    про доступні обстеження.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-card">
+
+                <div>
+                    💰
+                </div>
+
+                <h3>
+                    Ціни
+                </h3>
+
+                <p>
+                    Перехід до сторінки
+                    з актуальними цінами.
+                </p>
+
+            </div>
+
+
+
+            <div class="info-card">
+
+                <div>
+                    📅
+                </div>
+
+                <h3>
+                    Запис
+                </h3>
+
+                <p>
+                    Допомога з переходом
+                    на сторінку запису.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+</main>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <div>
+
+            <h3>
+                Урологічний кабінет
+            </h3>
+
+            <p>
+                лікаря Супруненка
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <p>
+                📍 м. Полтава, вул. Чорновола 2Б
+            </p>
+
+            <p>
+                © 2026 Урологічний кабінет
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =========================================================
+     LOCAL AI BOT
+     БЕЗ API
+     БЕЗ СЕРВЕРА
+========================================================= -->
+
+<script>
+
+"use strict";
+
+
+/* =========================================================
+   ELEMENTS
+========================================================= */
+
+const input =
+    document.getElementById("aiInput");
+
+const messages =
+    document.getElementById("aiMessages");
+
+const sendButton =
+    document.getElementById("sendButton");
+
+const typing =
+    document.getElementById("typing");
+
+const clearChatButton =
+    document.getElementById("clearChat");
+
+const mobileMenu =
+    document.getElementById("mobileMenu");
+
+const nav =
+    document.querySelector("nav");
+
+
+
+/* =========================================================
+   БАЗА ВІДПОВІДЕЙ
+========================================================= */
+
+const botAnswers = [
+
+    {
+        keywords: [
+            "послуг",
+            "послуги",
+            "робите",
+            "роблять",
+            "пропонуєте",
+            "можна зробити",
+            "що є"
+        ],
+
+        answer:
+            "У нашому урологічному кабінеті доступні консультації уролога та урологічні обстеження. Повний перелік послуг можна переглянути на сторінці «Ціни». 👨‍⚕️"
+    },
+
+
+    {
+        keywords: [
+            "консультац",
+            "прийом уролога",
+            "уролог"
+        ],
+
+        answer:
+            "У кабінеті лікаря Супруненка можна отримати консультацію уролога. Для уточнення деталей та вибору зручного часу перейдіть до розділу «Запис». 📅"
+    },
+
+
+    {
+        keywords: [
+            "узд",
+            "ультразвук",
+            "ультразвуков",
+            "обстеженн"
+        ],
+
+        answer:
+            "На сайті представлена інформація про урологічні обстеження. Щоб дізнатися, які саме обстеження доступні та їх актуальну вартість, відкрийте сторінку «Ціни». 🔬"
+    },
+
+
+    {
+        keywords: [
+            "аналіз",
+            "аналізи",
+            "лаборатор"
+        ],
+
+        answer:
+            "Інформацію щодо аналізів та необхідних обстежень можна уточнити під час консультації лікаря. ІІ-помічник не призначає аналізи самостійно. 🧪"
+    },
+
+
+    {
+        keywords: [
+            "ціна",
+            "ціни",
+            "вартість",
+            "скільки коштує",
+            "скільки"
+        ],
+
+        answer:
+            "Актуальні ціни на послуги розміщені на окремій сторінці сайту. Перейдіть до розділу «Ціни», щоб переглянути їх. 💰"
+    },
+
+
+    {
+        keywords: [
+            "запис",
+            "записатися",
+            "записатись",
+            "прийом",
+            "дата",
+            "час"
+        ],
+
+        answer:
+            "Щоб записатися на прийом до лікаря Супруненка, перейдіть на сторінку «Запис». Там можна залишити свої контактні дані та вибрати необхідну послугу. 📅"
+    },
+
+
+    {
+        keywords: [
+            "контакт",
+            "телефон",
+            "адрес",
+            "де знаход",
+            "знаходитесь",
+            "полтава"
+        ],
+
+        answer:
+            "Урологічний кабінет знаходиться за адресою: м. Полтава, вул. Чорновола 2Б. 📍 Детальні контактні дані можна переглянути на сторінці «Контакти»."
+    },
+
+
+    {
+        keywords: [
+            "лікар",
+            "супруненко",
+            "хто"
+        ],
+
+        answer:
+            "Прийом проводить лікар Супруненко. 👨‍⚕️ Детальнішу інформацію про кабінет та лікаря можна переглянути на головній сторінці сайту."
+    },
+
+
+    {
+        keywords: [
+            "цистит"
+        ],
+
+        answer:
+            "Якщо вас цікавить консультація щодо циститу, ви можете записатися на прийом до уролога. ІІ-помічник не встановлює діагнозів і не призначає лікування."
+    },
+
+
+    {
+        keywords: [
+            "простатит",
+            "простата"
+        ],
+
+        answer:
+            "Якщо вас турбують питання, пов'язані з простатою або простатитом, рекомендується звернутися на консультацію до уролога. Для запису перейдіть до розділу «Запис»."
+    },
+
+
+    {
+        keywords: [
+            "чоловіч",
+            "чоловікам",
+            "чоловіків"
+        ],
+
+        answer:
+            "Уролог займається питаннями чоловічого урологічного здоров'я. Для отримання індивідуальної консультації скористайтеся сторінкою «Запис»."
+    },
+
+
+    {
+        keywords: [
+            "підготов",
+            "готуватися",
+            "підготуватися"
+        ],
+
+        answer:
+            "Підготовка залежить від конкретної консультації або обстеження. Точні рекомендації краще уточнити у лікаря під час запису."
+    }
+
+];
+
+
+
+/* =========================================================
+   ЗАПАСНА ВІДПОВІДЬ
+========================================================= */
+
+const defaultAnswer =
+    "Я можу допомогти лише з інформацією про послуги урологічного кабінету, обстеження, ціни, запис та контакти. 🩺\n\nСпробуйте запитати, наприклад: «Які послуги є?», «Скільки коштує консультація?» або «Як записатися?»";
+
+
+
+/* =========================================================
+   ПОШУК ВІДПОВІДІ
+========================================================= */
+
+function getBotAnswer(question) {
+
+    const text =
+        question
+            .toLowerCase()
+            .replace(/[.,!?;:()[\]{}]/g, " ");
+
+    let bestAnswer = null;
+
+    let bestScore = 0;
+
+
+    botAnswers.forEach(function (item) {
+
+        let score = 0;
+
+
+        item.keywords.forEach(function (keyword) {
+
+            if (text.includes(keyword)) {
+
+                score++;
+
+            }
+
+        });
+
+
+        if (score > bestScore) {
+
+            bestScore = score;
+
+            bestAnswer = item.answer;
+
+        }
+
+    });
+
+
+    if (bestAnswer) {
+
+        return bestAnswer;
+
+    }
+
+
+    return defaultAnswer;
+
+}
+
+
+
+/* =========================================================
+   ADD USER MESSAGE
+========================================================= */
+
+function addUserMessage(text) {
+
+    const row =
+        document.createElement("div");
+
+    row.className =
+        "message-row user-row";
+
+
+    const message =
+        document.createElement("div");
+
+    message.className =
+        "ai-message user-message";
+
+
+    const name =
+        document.createElement("div");
+
+    name.className =
+        "message-name";
+
+    name.textContent =
+        "Ви";
+
+
+    const content =
+        document.createElement("div");
+
+    content.textContent =
+        text;
+
+
+    message.appendChild(name);
+
+    message.appendChild(content);
+
+    row.appendChild(message);
+
+    messages.appendChild(row);
+
+
+    messages.scrollTop =
+        messages.scrollHeight;
+
+}
+
+
+
+/* =========================================================
+   ADD BOT MESSAGE
+========================================================= */
+
+function addBotMessage(text) {
+
+    const row =
+        document.createElement("div");
+
+    row.className =
+        "message-row bot-row";
+
+
+    const avatar =
+        document.createElement("div");
+
+    avatar.className =
+        "message-avatar";
+
+    avatar.textContent =
+        "🤖";
+
+
+    const message =
+        document.createElement("div");
+
+    message.className =
+        "ai-message bot-message";
+
+
+    const name =
+        document.createElement("div");
+
+    name.className =
+        "message-name";
+
+    name.textContent =
+        "ІІ-помічник";
+
+
+    const content =
+        document.createElement("div");
+
+    content.style.whiteSpace =
+        "pre-line";
+
+    content.textContent =
+        text;
+
+
+    message.appendChild(name);
+
+    message.appendChild(content);
+
+    row.appendChild(avatar);
+
+    row.appendChild(message);
+
+    messages.appendChild(row);
+
+
+    messages.scrollTop =
+        messages.scrollHeight;
+
+}
+
+
+
+/* =========================================================
+   TYPING
+========================================================= */
+
+function showTyping() {
+
+    if (typing) {
+
+        typing.classList.add(
+            "show"
+        );
+
+    }
+
+
+    messages.scrollTop =
+        messages.scrollHeight;
+
+}
+
+
+function hideTyping() {
+
+    if (typing) {
+
+        typing.classList.remove(
+            "show"
+        );
+
+    }
+
+}
+
+
+
+/* =========================================================
+   SEND MESSAGE
+========================================================= */
+
+function sendMessage() {
+
+    const text =
+        input.value.trim();
+
+
+    if (!text) {
+
+        return;
+
+    }
+
+
+    if (input.disabled) {
+
+        return;
+
+    }
+
+
+    /* USER */
+
+    addUserMessage(text);
+
+
+    /* CLEAR */
+
+    input.value = "";
+
+
+    /* DISABLE */
+
+    input.disabled =
+        true;
+
+    sendButton.disabled =
+        true;
+
+
+    /* TYPING */
+
+    showTyping();
+
+
+    /*
+       Невелика затримка,
+       щоб бот виглядав природніше.
+    */
+
+    setTimeout(function () {
+
+        const answer =
+            getBotAnswer(text);
+
+
+        hideTyping();
+
+
+        addBotMessage(
+            answer
+        );
+
+
+        input.disabled =
+            false;
+
+        sendButton.disabled =
+            false;
+
+        input.focus();
+
+    }, 600);
+
+}
+
+
+
+/* =========================================================
+   QUICK QUESTIONS
+========================================================= */
+
+function quickQuestion(question) {
+
+    if (input.disabled) {
+
+        return;
+
+    }
+
+
+    input.value =
+        question;
+
+
+    sendMessage();
+
+}
+
+
+window.quickQuestion =
+    quickQuestion;
+
+window.sendMessage =
+    sendMessage;
+
+
+
+/* =========================================================
+   ENTER
+========================================================= */
+
+if (input) {
+
+    input.addEventListener(
+        "keydown",
+        function (event) {
+
+            if (
+                event.key === "Enter" &&
+                !event.shiftKey
+            ) {
+
+                event.preventDefault();
+
+                sendMessage();
+
+            }
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   CLEAR CHAT
+========================================================= */
+
+if (clearChatButton) {
+
+    clearChatButton.addEventListener(
+        "click",
+        function () {
+
+            messages.innerHTML = `
+
+                <div class="message-row bot-row">
+
+                    <div class="message-avatar">
+                        🤖
+                    </div>
+
+                    <div class="ai-message bot-message">
+
+                        <div class="message-name">
+                            ІІ-помічник
+                        </div>
+
+                        <div>
+
+                            Чат очищено. 🧹
+
+                            <br>
+                            <br>
+
+                            Я готовий відповісти
+                            на ваше питання щодо
+                            послуг кабінету.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            `;
+
+
+            input.focus();
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+if (
+    mobileMenu &&
+    nav
+) {
+
+    mobileMenu.addEventListener(
+        "click",
+        function () {
+
+            nav.classList.toggle(
+                "mobile-open"
+            );
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+   THEME
+========================================================= */
+
+function loadTheme() {
+
+    const savedTheme =
+        localStorage.getItem(
+            "theme"
+        );
+
+
+    document.body.classList.toggle(
+        "dark-mode",
+        savedTheme === "dark"
+    );
+
+}
+
+
+loadTheme();
+
+
+
+/* =========================================================
+   THEME STORAGE
+========================================================= */
+
+window.addEventListener(
+    "storage",
+    function (event) {
+
+        if (
+            event.key === "theme"
+        ) {
+
+            loadTheme();
+
+        }
+
+    }
+);
+
+</script>
+
+
+<script src="clinic.js"></script></body>
+
+</html>
