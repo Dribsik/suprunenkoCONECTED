@@ -50,3 +50,16 @@ html[data-clinic-theme=dark] .hero-visual{color:#17383e}
 body{transition:opacity .14s ease}
 body.page-leaving{opacity:0}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;translate:none}}
+body, main {
+  opacity: 1 !important;
+  visibility: visible !important;
+  animation: none !important;
+}
+
+body {
+  display: block !important;
+}
+
+#siteNotice:not([open]) {
+  display: none !important;
+}
